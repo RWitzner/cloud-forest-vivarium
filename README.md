@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://vivarium-12.vercel.app/"><strong>Live exhibit</strong></a> ·
-  <a href="https://github.com/RWitzner/cloud-forest-vivarium/releases/download/v1.0.0/Cloud-Forest.mp4">Film (54s)</a> ·
+  <a href="#short-film">Film (54s)</a> ·
   <a href="https://github.com/RWitzner/cloud-forest-vivarium/releases/download/v1.0.0/Cloud-Forest.html">Offline</a> ·
   <a href="#run-locally">Setup</a>
 </p>
@@ -63,6 +63,15 @@ or a [soldier](https://vivarium-12.vercel.app/?seed=12&follow=ant-3).
 | Escape, 0 | Dismiss a panel or return to the full case |
 
 </details>
+
+## Short film
+
+https://github.com/user-attachments/assets/8796347c-418f-4548-ac5d-5b47c7ad90b9
+
+<p align="center">
+  Download the film in <a href="https://github.com/RWitzner/cloud-forest-vivarium/releases/download/v1.0.0/Cloud-Forest.mp4">widescreen</a>
+  or <a href="https://github.com/RWitzner/cloud-forest-vivarium/releases/download/v1.0.0/Cloud-Forest-Mobile.mp4">portrait</a>.
+</p>
 
 ## How the forest lives
 
